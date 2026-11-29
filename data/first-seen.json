@@ -486,5 +486,13 @@
   "urlbase": "/th?id=OHR.SommaroyBridge_ZH-CN0060105443",
   "first_seen_at": "2026-11-28T17:10:25+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261129": {
+  "date": "20261129",
+  "fullstartdate": "202611291600",
+  "enddate": "20261130",
+  "urlbase": "/th?id=OHR.QuiraingSkye_ZH-CN0793055710",
+  "first_seen_at": "2026-11-29T22:52:59+00:00",
+  "already_archived_at_first_seen": false
  }
 }
