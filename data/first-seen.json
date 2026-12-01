@@ -494,5 +494,13 @@
   "urlbase": "/th?id=OHR.QuiraingSkye_ZH-CN0793055710",
   "first_seen_at": "2026-11-29T22:52:59+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261130": {
+  "date": "20261130",
+  "fullstartdate": "202611301600",
+  "enddate": "20261201",
+  "urlbase": "/th?id=OHR.EmperorAntarctica_ZH-CN2597241765",
+  "first_seen_at": "2026-12-01T03:07:23+00:00",
+  "already_archived_at_first_seen": false
  }
 }
