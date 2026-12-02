@@ -510,5 +510,13 @@
   "urlbase": "/th?id=OHR.ValettaSunrise_ZH-CN2806828520",
   "first_seen_at": "2026-12-01T23:07:01+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261202": {
+  "date": "20261202",
+  "fullstartdate": "202612021600",
+  "enddate": "20261203",
+  "urlbase": "/th?id=OHR.FicasBenghalensis_ZH-CN3012138144",
+  "first_seen_at": "2026-12-02T22:00:02+00:00",
+  "already_archived_at_first_seen": false
  }
 }
