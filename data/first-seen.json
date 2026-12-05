@@ -534,5 +534,13 @@
   "urlbase": "/th?id=OHR.SanibelMangroves_ZH-CN3894715519",
   "first_seen_at": "2026-12-04T23:30:25+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261205": {
+  "date": "20261205",
+  "fullstartdate": "202612051600",
+  "enddate": "20261206",
+  "urlbase": "/th?id=OHR.BlueDanube_ZH-CN4053999132",
+  "first_seen_at": "2026-12-05T17:28:55+00:00",
+  "already_archived_at_first_seen": false
  }
 }
