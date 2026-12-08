@@ -550,5 +550,13 @@
   "urlbase": "/th?id=OHR.DaxueY26_ZH-CN4028726564",
   "first_seen_at": "2026-12-06T22:55:28+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261207": {
+  "date": "20261207",
+  "fullstartdate": "202612071600",
+  "enddate": "20261208",
+  "urlbase": "/th?id=OHR.LaplandTree_ZH-CN4766952241",
+  "first_seen_at": "2026-12-08T02:32:50+00:00",
+  "already_archived_at_first_seen": false
  }
 }
