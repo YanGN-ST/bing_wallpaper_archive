@@ -558,5 +558,13 @@
   "urlbase": "/th?id=OHR.LaplandTree_ZH-CN4766952241",
   "first_seen_at": "2026-12-08T02:32:50+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261208": {
+  "date": "20261208",
+  "fullstartdate": "202612081600",
+  "enddate": "20261209",
+  "urlbase": "/th?id=OHR.TempleApollo_ZH-CN4760088491",
+  "first_seen_at": "2026-12-09T02:06:22+00:00",
+  "already_archived_at_first_seen": false
  }
 }
