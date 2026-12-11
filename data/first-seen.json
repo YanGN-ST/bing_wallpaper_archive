@@ -574,5 +574,13 @@
   "urlbase": "/th?id=OHR.CheshireDeer_ZH-CN4262413621",
   "first_seen_at": "2026-12-09T18:22:20+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261210": {
+  "date": "20261210",
+  "fullstartdate": "202612101600",
+  "enddate": "20261211",
+  "urlbase": "/th?id=OHR.ChoptaTrek_ZH-CN8677683769",
+  "first_seen_at": "2026-12-11T06:08:30+00:00",
+  "already_archived_at_first_seen": false
  }
 }
