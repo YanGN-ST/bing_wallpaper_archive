@@ -582,5 +582,13 @@
   "urlbase": "/th?id=OHR.ChoptaTrek_ZH-CN8677683769",
   "first_seen_at": "2026-12-11T06:08:30+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261211": {
+  "date": "20261211",
+  "fullstartdate": "202612111600",
+  "enddate": "20261212",
+  "urlbase": "/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902",
+  "first_seen_at": "2026-12-12T01:52:43+00:00",
+  "already_archived_at_first_seen": false
  }
 }
