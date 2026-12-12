@@ -590,5 +590,13 @@
   "urlbase": "/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902",
   "first_seen_at": "2026-12-12T01:52:43+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261212": {
+  "date": "20261212",
+  "fullstartdate": "202612121600",
+  "enddate": "20261213",
+  "urlbase": "/th?id=OHR.FourGait_ZH-CN9285391293",
+  "first_seen_at": "2026-12-12T20:04:02+00:00",
+  "already_archived_at_first_seen": false
  }
 }
