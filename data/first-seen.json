@@ -598,5 +598,13 @@
   "urlbase": "/th?id=OHR.FourGait_ZH-CN9285391293",
   "first_seen_at": "2026-12-12T20:04:02+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261213": {
+  "date": "20261213",
+  "fullstartdate": "202612131600",
+  "enddate": "20261214",
+  "urlbase": "/th?id=OHR.CarduelisFlammea_ZH-CN6704504459",
+  "first_seen_at": "2026-12-14T03:58:27+00:00",
+  "already_archived_at_first_seen": false
  }
 }
