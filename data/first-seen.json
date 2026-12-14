@@ -606,5 +606,13 @@
   "urlbase": "/th?id=OHR.CarduelisFlammea_ZH-CN6704504459",
   "first_seen_at": "2026-12-14T03:58:27+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261214": {
+  "date": "20261214",
+  "fullstartdate": "202612141600",
+  "enddate": "20261215",
+  "urlbase": "/th?id=OHR.BlackForest_ZH-CN0985743298",
+  "first_seen_at": "2026-12-14T21:33:29+00:00",
+  "already_archived_at_first_seen": false
  }
 }
