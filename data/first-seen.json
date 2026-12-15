@@ -614,5 +614,13 @@
   "urlbase": "/th?id=OHR.BlackForest_ZH-CN0985743298",
   "first_seen_at": "2026-12-14T21:33:29+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261215": {
+  "date": "20261215",
+  "fullstartdate": "202612151600",
+  "enddate": "20261216",
+  "urlbase": "/th?id=OHR.Pokljuka_ZH-CN4637610167",
+  "first_seen_at": "2026-12-15T19:50:22+00:00",
+  "already_archived_at_first_seen": false
  }
 }
