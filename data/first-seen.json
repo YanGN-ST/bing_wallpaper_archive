@@ -622,5 +622,13 @@
   "urlbase": "/th?id=OHR.Pokljuka_ZH-CN4637610167",
   "first_seen_at": "2026-12-15T19:50:22+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261216": {
+  "date": "20261216",
+  "fullstartdate": "202612161600",
+  "enddate": "20261217",
+  "urlbase": "/th?id=OHR.TadamiLineTrain_ZH-CN5194778899",
+  "first_seen_at": "2026-12-16T21:22:47+00:00",
+  "already_archived_at_first_seen": false
  }
 }
