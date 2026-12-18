@@ -638,5 +638,13 @@
   "urlbase": "/th?id=OHR.PortoVenere_ZH-CN2256584154",
   "first_seen_at": "2026-12-17T20:45:19+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261218": {
+  "date": "20261218",
+  "fullstartdate": "202612181600",
+  "enddate": "20261219",
+  "urlbase": "/th?id=OHR.Ailuropoda_ZH-CN5419382955",
+  "first_seen_at": "2026-12-18T20:47:17+00:00",
+  "already_archived_at_first_seen": false
  }
 }
