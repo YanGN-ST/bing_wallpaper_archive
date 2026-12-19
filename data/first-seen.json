@@ -646,5 +646,13 @@
   "urlbase": "/th?id=OHR.Ailuropoda_ZH-CN5419382955",
   "first_seen_at": "2026-12-18T20:47:17+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261219": {
+  "date": "20261219",
+  "fullstartdate": "202612191600",
+  "enddate": "20261220",
+  "urlbase": "/th?id=OHR.Hamnoy_ZH-CN5658619076",
+  "first_seen_at": "2026-12-19T19:57:03+00:00",
+  "already_archived_at_first_seen": false
  }
 }
