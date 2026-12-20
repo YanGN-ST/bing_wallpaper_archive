@@ -654,5 +654,13 @@
   "urlbase": "/th?id=OHR.Hamnoy_ZH-CN5658619076",
   "first_seen_at": "2026-12-19T19:57:03+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261220": {
+  "date": "20261220",
+  "fullstartdate": "202612201600",
+  "enddate": "20261221",
+  "urlbase": "/th?id=OHR.BNPsunrise_ZH-CN2905271043",
+  "first_seen_at": "2026-12-20T20:16:50+00:00",
+  "already_archived_at_first_seen": false
  }
 }
