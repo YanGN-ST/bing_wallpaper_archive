@@ -662,5 +662,13 @@
   "urlbase": "/th?id=OHR.BNPsunrise_ZH-CN2905271043",
   "first_seen_at": "2026-12-20T20:16:50+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261221": {
+  "date": "20261221",
+  "fullstartdate": "202612211600",
+  "enddate": "20261222",
+  "urlbase": "/th?id=OHR.KunmingSolstice_ZH-CN2654615633",
+  "first_seen_at": "2026-12-21T18:11:25+00:00",
+  "already_archived_at_first_seen": false
  }
 }
