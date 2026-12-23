@@ -678,5 +678,13 @@
   "urlbase": "/th?id=OHR.EdinburghHoliday_ZH-CN6209444620",
   "first_seen_at": "2026-12-22T19:37:22+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261223": {
+  "date": "20261223",
+  "fullstartdate": "202612231600",
+  "enddate": "20261224",
+  "urlbase": "/th?id=OHR.SantaStockings_ZH-CN9883648008",
+  "first_seen_at": "2026-12-23T19:16:59+00:00",
+  "already_archived_at_first_seen": false
  }
 }
