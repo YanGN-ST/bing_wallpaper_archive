@@ -686,5 +686,13 @@
   "urlbase": "/th?id=OHR.SantaStockings_ZH-CN9883648008",
   "first_seen_at": "2026-12-23T19:16:59+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261224": {
+  "date": "20261224",
+  "fullstartdate": "202612241600",
+  "enddate": "20261225",
+  "urlbase": "/th?id=OHR.LittleReindeer_ZH-CN2132257653",
+  "first_seen_at": "2026-12-24T19:13:54+00:00",
+  "already_archived_at_first_seen": false
  }
 }
