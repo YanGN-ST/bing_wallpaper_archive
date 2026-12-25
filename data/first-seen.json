@@ -694,5 +694,13 @@
   "urlbase": "/th?id=OHR.LittleReindeer_ZH-CN2132257653",
   "first_seen_at": "2026-12-24T19:13:54+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261225": {
+  "date": "20261225",
+  "fullstartdate": "202612251600",
+  "enddate": "20261226",
+  "urlbase": "/th?id=OHR.DerbyshireSnow_ZH-CN5725497492",
+  "first_seen_at": "2026-12-25T18:58:53+00:00",
+  "already_archived_at_first_seen": false
  }
 }
