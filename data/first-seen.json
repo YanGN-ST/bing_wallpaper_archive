@@ -718,5 +718,13 @@
   "urlbase": "/th?id=OHR.GwaliorTemple_ZH-CN4486212672",
   "first_seen_at": "2026-12-27T20:58:55+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261228": {
+  "date": "20261228",
+  "fullstartdate": "202612281600",
+  "enddate": "20261229",
+  "urlbase": "/th?id=OHR.BoholHills_ZH-CN4967737103",
+  "first_seen_at": "2026-12-28T19:24:43+00:00",
+  "already_archived_at_first_seen": false
  }
 }
