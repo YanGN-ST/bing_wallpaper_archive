@@ -726,5 +726,13 @@
   "urlbase": "/th?id=OHR.BoholHills_ZH-CN4967737103",
   "first_seen_at": "2026-12-28T19:24:43+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261229": {
+  "date": "20261229",
+  "fullstartdate": "202612291600",
+  "enddate": "20261230",
+  "urlbase": "/th?id=OHR.CastleCalascio_ZH-CN6979266451",
+  "first_seen_at": "2026-12-29T22:23:29+00:00",
+  "already_archived_at_first_seen": false
  }
 }
