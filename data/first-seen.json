@@ -742,5 +742,13 @@
   "urlbase": "/th?id=OHR.LondonNYE_ZH-CN5407461757",
   "first_seen_at": "2026-12-30T16:29:17+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20261231": {
+  "date": "20261231",
+  "fullstartdate": "202612311600",
+  "enddate": "20270101",
+  "urlbase": "/th?id=OHR.TreeLions_ZH-CN7162636551",
+  "first_seen_at": "2026-12-31T16:43:58+00:00",
+  "already_archived_at_first_seen": false
  }
 }
