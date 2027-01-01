@@ -750,5 +750,13 @@
   "urlbase": "/th?id=OHR.TreeLions_ZH-CN7162636551",
   "first_seen_at": "2026-12-31T16:43:58+00:00",
   "already_archived_at_first_seen": false
+ },
+ "20270101": {
+  "date": "20270101",
+  "fullstartdate": "202701011600",
+  "enddate": "20270102",
+  "urlbase": "/th?id=OHR.BlancMassif_ZH-CN6091760978",
+  "first_seen_at": "2027-01-01T22:26:11+00:00",
+  "already_archived_at_first_seen": false
  }
 }
